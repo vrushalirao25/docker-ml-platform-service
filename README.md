@@ -1,23 +1,23 @@
-# 🚀 Dockerized ML Platform Service
+# Dockerized ML Platform Service
 
 > **FastAPI · Redis · Docker Compose**  
 > A production-style containerized ML inference service demonstrating platform engineering principles: service orchestration, intelligent caching, input validation, and observability.
 
 ---
 
-## ✨ Key Highlights
+## Key Highlights
 
 | Feature | Description |
 |---|---|
-| 🧠 ML Inference API | FastAPI-based prediction service with Pydantic validation |
-| ⚡ Redis Caching | Avoids recomputation for repeated inputs — significant latency reduction |
-| 🐳 Multi-Service Orchestration | Docker Compose manages service lifecycle and networking |
-| 🛡️ Fault Tolerance | Graceful degradation when Redis is unavailable |
-| 🔍 Observability-Ready | Structured logging + `/health` endpoint for load balancer / Kubernetes probes |
+| ML Inference API | FastAPI-based prediction service with Pydantic validation |
+| Redis Caching | Avoids recomputation for repeated inputs — significant latency reduction |
+| Multi-Service Orchestration | Docker Compose manages service lifecycle and networking |
+| Fault Tolerance | Graceful degradation when Redis is unavailable |
+| Observability-Ready | Structured logging + `/health` endpoint for load balancer / Kubernetes probes |
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 ```
 Client
   │
@@ -31,7 +31,7 @@ FastAPI (port 8000)
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - **Runtime**: Python 3.11 (FastAPI, Pydantic, Uvicorn)
 - **Caching**: Redis 7
@@ -40,7 +40,7 @@ FastAPI (port 8000)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```
 docker-ml-platform-service/
 │
@@ -60,7 +60,7 @@ docker-ml-platform-service/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -79,7 +79,7 @@ http://localhost:8000/docs
 
 ---
 
-## 🌐 API Reference
+## API Reference
 
 ### `GET /health`
 Service health check — used by load balancers and container orchestrators.
@@ -109,7 +109,7 @@ Run inference with Redis-backed caching.
 
 ---
 
-## ⚡ Engineering Decisions
+## Engineering Decisions
 
 ### 1. Redis Caching
 Repeated inference requests with identical inputs return instantly from cache — no model execution cost. Critical for high-throughput ML services.
@@ -128,7 +128,7 @@ Request traces, cache hit/miss events, and errors are logged consistently — en
 
 ---
 
-## 🧠 Key Learnings
+## Key Learnings
 
 - Containerizing Python services with production-grade Dockerfile patterns (non-root user, layer caching, slim base image)
 - Orchestrating multi-service architectures with Docker Compose
@@ -138,7 +138,7 @@ Request traces, cache hit/miss events, and errors are logged consistently — en
 
 ---
 
-## 🔭 Roadmap
+## Roadmap
 
 - [ ] Kubernetes deployment (Helm chart + HPA for autoscaling)
 - [ ] CI/CD pipeline via GitHub Actions → push to AWS ECR
@@ -148,7 +148,7 @@ Request traces, cache hit/miss events, and errors are logged consistently — en
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Vrushali Rao** — Senior Technical Lead, Platform Engineering  
 [![GitHub](https://img.shields.io/badge/GitHub-vrushalirao25-181717?style=flat&logo=github)](https://github.com/vrushalirao25)
